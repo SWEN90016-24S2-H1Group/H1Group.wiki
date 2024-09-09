@@ -9,6 +9,6 @@
 
 3. [Stand Up Meeting](Design-Concept-Diary)
 
-    3.1 [#1 30/08/2024](Stand-Up)
+    3.1 [#1 30/08/2024](Stand-Up-Meeting-1)
 
-    3.2 [#2 03/09/2024](Stand-UP)
+    3.2 [#2 03/09/2024](Stand-UP-Meeting-2)
