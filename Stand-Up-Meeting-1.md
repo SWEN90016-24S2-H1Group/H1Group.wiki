@@ -1,8 +1,8 @@
 # SWEN90016 24S2 Stand Up Meeting - Aug 30, 2024
 
 ## Attendees
-- Zixuan Zhang
-- Binhui Zeng
+- Beryl
+- Briana
 - Ming Lu
 - Fangyi Shi
 - Deyu Miao
