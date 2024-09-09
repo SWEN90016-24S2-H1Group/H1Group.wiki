@@ -1,0 +1,14 @@
+1. [Home and Introduction](https://github.com/SWEN90016-24S2-H1Group/H1Group/wiki)
+
+2. [Regular Meeting Notes](Regular-Meeting-Notes)
+
+    2.1 [26/08/2024](Meeting-Notes)
+
+    2.2 [03/09/2024](Meeting-Notes)
+
+
+3. [Stand Up Meeting](Design-Concept-Diary)
+
+    3.1 [30/08/2024](Meeting-Notes)
+
+    3.2 [03/09/2024](Meeting-Notes)
