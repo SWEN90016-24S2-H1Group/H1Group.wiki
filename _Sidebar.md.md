@@ -2,9 +2,9 @@
 
 2. [Regular Meeting Notes](Regular-Meeting-Notes)
 
-    2.1 [#1 26/08/2024](Team-Meeting)
+    2.1 [#1 26/08/2024](Team-Meeting-1)
 
-    2.2 [#2 03/09/2024](Team-Meeting)
+    2.2 [#2 03/09/2024](Team-Meeting-2)
 
 
 3. [Stand Up Meeting](Design-Concept-Diary)
