@@ -6,6 +6,8 @@
 
     2.2 [#2 03/09/2024](Team-Meeting-2)
 
+    2.3 [#3 10/09/2024](Team-Meeting-3)
+
 
 3. [Stand Up Meeting](Design-Concept-Diary)
 
