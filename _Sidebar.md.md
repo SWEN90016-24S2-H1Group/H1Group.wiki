@@ -2,11 +2,11 @@
 
 2. [Regular Meeting Notes](Regular-Meeting-Notes)
 
-    2.1 [#1 26/08/2024](Sprint1-Planning)
+    2.1 [#1 26/08/2024 Sprint1-Planning](Sprint1-Planning)
 
     2.2 [#2 03/09/2024](Team-Meeting)
 
-    2.3 [#3 10/09/2024](Sprint2-Planning)
+    2.3 [#3 10/09/2024 Sprint2-Planning](Sprint2-Planning)
 
 
 3. [Stand Up Meeting](Design-Concept-Diary)
