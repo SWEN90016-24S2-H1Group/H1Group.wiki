@@ -9,8 +9,14 @@
     2.3 [#3 10/09/2024](Team-meeting-3)
 
 
-3. [Stand Up Meeting](Design-Concept-Diary)
+3. [Stand Up Meeting](Stand-Up-Meeting)
 
     3.1 [#1 30/08/2024](Stand-Up-Meeting-1)
 
     3.2 [#2 03/09/2024](Stand-UP-Meeting-2)
+
+4. [Sprint Document](Sprint-Document)
+
+    3.1 [#1 Sprint1 Planning](Sprint-1-Planning)
+
+    3.2 [#2 Sprint2 Planning](Sprint-2-Planning)
