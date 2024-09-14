@@ -34,3 +34,10 @@
 - **What did you do**: Finished her parts of the PEP.
 - **What you will do**: Modify and improve her parts.
 - **Difficulties**: Some questions about the content, which will be discussed during the regular meeting.
+
+---
+
+### Fnagyi
+- **What did you do**: Almost finished her parts of the PEP, brought some information from Ed about our PEP.
+- **What you will do**: Finish and improve her parts.
+- **Difficulties**: None.
