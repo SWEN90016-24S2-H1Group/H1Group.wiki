@@ -17,6 +17,9 @@
 
     3.3 [#3 13/09/2024](Stand-UP-Meeting-3)
 
+    3.4 [#4 20/09/2024](Stand-UP-Meeting-4)
+
+
 4. [Sprint Document](Sprint-Document)
 
     3.1 [#1 Sprint1 Planning](Sprint-1-Planning)
