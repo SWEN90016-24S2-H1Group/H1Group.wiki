@@ -25,3 +25,5 @@
     3.1 [#1 Sprint1 Planning](Sprint-1-Planning)
 
     3.2 [#2 Sprint2 Planning](Sprint-2-Planning)
+
+    3.3 [#2 Sprint3 Planning](Sprint-3-Planning)
