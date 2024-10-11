@@ -1,4 +1,4 @@
-# Technical Guide for Plugins
+# Technical Guide for Plugins V6.0
 
 This guide is designed to help the development team understand the setup and usage of key plugins on the website, especially focusing on the Tourfic plugin, which handles the core booking functionalities.
 
