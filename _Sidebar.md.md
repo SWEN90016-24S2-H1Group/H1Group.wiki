@@ -28,3 +28,4 @@
 
     3.3 [#2 Sprint3 Planning](Sprint-3-Planning)
 5. [User Guide](User-Guide)
+6. [Technical Guide](Technical-Guide)
