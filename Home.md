@@ -23,7 +23,7 @@ The purpose of this project is to deliver a seamless and user-friendly booking p
 - **Create a Scalable Solution**: Build a flexible platform that can accommodate future expansion and additional functionalities as OZ Epic Explorations grows.
 
 #### Team Insights
-This project is developed by a team of 4-6 students from the University of Melbourne, working on a tight schedule of 6 weeks with no dedicated budget for the pilot phase. The team follows the Scrum framework, using iterative development to quickly adapt to changes and deliver value incrementally. Through regular sprint planning, daily stand-up meetings, and sprint reviews, the team ensures transparency, accountability, and continuous improvement.
+The team follows the Scrum framework, using iterative development to quickly adapt to changes and deliver value incrementally. Through regular sprint planning, daily stand-up meetings, and sprint reviews, the team ensures transparency, accountability, and continuous improvement.
 
  - Proudct Owner: Binhui Zeng
  - Scrum Master: Zixuan Zhang
