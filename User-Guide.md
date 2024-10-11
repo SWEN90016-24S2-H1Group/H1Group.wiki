@@ -1,4 +1,4 @@
-## User Guide for Hotel System
+## User Guide V2.0
 ### U01. User Sign Up
 **Role**: Customer, Franchisee, Admin
 **Description**: Users can sign up through a registration form.  
