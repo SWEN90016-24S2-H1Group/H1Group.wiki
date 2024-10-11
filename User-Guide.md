@@ -4,9 +4,12 @@
 **Description**: Users can sign up through a registration form.  
 **Steps**:
 1. Click `don't have an account?`, go to the registration page and fill in the required details (name, email, phone number, etc.).
+
 <img width="1187" alt="截屏2024-10-11 下午7 10 32" src="https://github.com/user-attachments/assets/7e4ebadd-aedd-4bf9-8631-c10238d6b2b0">
+
 2. Upload an identifying document (e.g., ID card).
-3. Click **Register** to complete the process.
+3. Click `Register` to complete the process.
+
 <img width="804" alt="截屏2024-10-11 下午7 12 18" src="https://github.com/user-attachments/assets/0ffb42de-9d33-4ba0-8010-d4f7d4c08b00">
 4. A confirmation email will be sent for account verification.
 5. Verify the account using the provided OTP in the email.
