@@ -16,8 +16,8 @@
 **Role**: Admin, Franchisee
 **Description**: Import hotel data using a CSV file.  
 **Steps**:
-1. Navigate to the **Import** section from the menu.
-2. Click **IMPORT HOTELS AND ROOMS** and select the file from your computer.
+1. Navigate to the `Import` section from the menu.
+2. Click `IMPORT HOTELS AND ROOMS` and select the file from your computer.
 3. Ensure the CSV includes the Hotel Name, Address, Room Types, Availability, Contact Info, and Pricing.
 4. Confirm the import to update the hotel listings.
 
