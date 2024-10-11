@@ -25,9 +25,9 @@ The purpose of this project is to deliver a seamless and user-friendly booking p
 #### Team Insights
 This project is developed by a team of 4-6 students from the University of Melbourne, working on a tight schedule of 6 weeks with no dedicated budget for the pilot phase. The team follows the Scrum framework, using iterative development to quickly adapt to changes and deliver value incrementally. Through regular sprint planning, daily stand-up meetings, and sprint reviews, the team ensures transparency, accountability, and continuous improvement.
 
-Proudct Owner: Binhui Zeng
-Scrum Master: Zixuan Zhang
-Develop Members: Fangyi Shi, Deyu Miao, Zixuan Zhang, Binhui Zeng
+ - Proudct Owner: Binhui Zeng
+ - Scrum Master: Zixuan Zhang
+ - Develop Members: Fangyi Shi, Deyu Miao, Zixuan Zhang, Binhui Zeng
 
 
 ## 2. [Regular Meeting Notes](https://github.com/SWEN90016-24S2-H1Group/H1Group/wiki/Regular-Meeting-Notes)
