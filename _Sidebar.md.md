@@ -40,23 +40,23 @@
 
 4. [Sprint Document](Sprint-Document)
 
-    3.1 [Sprint1 Planning](Sprint-1-Planning)
+    4.1 [Sprint1 Planning](Sprint-1-Planning)
 
-    3.2 [Sprint1 Review](Sprint-1-Review)
+    4.2 [Sprint1 Review](Sprint-1-Review)
 
-    3.3 [Sprint1 Retrospective](Sprint-1-Retrospective)
+    4.3 [Sprint1 Retrospective](Sprint-1-Retrospective)
 
-    3.4 [Sprint2 Planning](Sprint-2-Planning)
+    4.4 [Sprint2 Planning](Sprint-2-Planning)
 
-    3.5 [Sprint2 Review](Sprint-2-Review)
+    4.5 [Sprint2 Review](Sprint-2-Review)
 
-    3.6 [Sprint2 Retrospective](Sprint-2-Retrospective)
+    4.6 [Sprint2 Retrospective](Sprint-2-Retrospective)
 
-    3.7 [Sprint3 Planning](Sprint-3-Planning)
+    4.7 [Sprint3 Planning](Sprint-3-Planning)
 
-    3.8 [Sprint3 Review](Sprint-3-Review)
+    4.8 [Sprint3 Review](Sprint-3-Review)
 
-    3.9 [Sprint3 Retrospective](Sprint-3-Retrospective)
+    4.9 [Sprint3 Retrospective](Sprint-3-Retrospective)
 
 5. [User Guide](User-Guide)
 
