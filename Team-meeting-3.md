@@ -8,9 +8,8 @@
 - Briana
 
 ## Wordpress.org
-1. Using local service firstly, in the end, we'll move it into a web server.
-2. Everyone should install it and start coding.
+1. Everyone should install it and start coding.
 
 ## Sprint2 Planning
-1. Decide to do U05 and U09 during Sprint 2.
+1. Decide to do U09 and U10 during Sprint 1.
 2. Break down the tasks and allocate different parts for each member.
