@@ -1,7 +1,7 @@
 # Sprint Review
  
 **Sprint Number:** 2  
-**Date:** 13/09/2024  
+**Date:** 20/09/2024  
 **Attendees:** Everyone  
 
 ## Sprint Goal
