@@ -1,7 +1,7 @@
 # Sprint Three Review
 
 **Sprint Number:** 3  
-**Date:** 11/10/2024  
+**Date:** 20/09/2024  
 **Attendees:** Everyone  
 
 ## Sprint Goal
