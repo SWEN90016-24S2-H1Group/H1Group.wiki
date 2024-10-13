@@ -1,8 +1,7 @@
 # Sprint 1 Review
-
-**Project Name:** FEIT Immersive and Innovative Teaching Technologies (code: TT)  
+ 
 **Sprint Number:** 1  
-**Date:** 25/08/2024  
+**Date:** 06/09/2024  
 **Attendees:** Everyone  
 
 ## Sprint Goal
