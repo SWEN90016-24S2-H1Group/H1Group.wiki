@@ -2,7 +2,7 @@
 
 **Sprint Number:** 3  
 **Date:** 11/10/2024  
-**Attendees:** Everyone  
+**Attendees:** Everyone except Ming Lu  
 
 ## What Went Well:
 
