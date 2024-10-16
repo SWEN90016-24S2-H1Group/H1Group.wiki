@@ -2,7 +2,7 @@
  
 **Sprint Number:** 2  
 **Date:** 20/09/2024  
-**Attendees:** Everyone  
+**Attendees:** Everyone except Ming Lu
 
 ## Sprint Goal
 
