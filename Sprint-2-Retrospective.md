@@ -2,7 +2,7 @@
 
 **Sprint Number:** 2  
 **Date:** 13/09/2024  
-**Attendees:** Everyone  
+**Attendees:** Everyone except Ming Lu  
 
 ## Objective of Retrospective
 
